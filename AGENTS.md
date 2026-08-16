@@ -31,10 +31,12 @@ the next phase. Every phase: discover → plan → implement → verify → repo
 npm install
 npm run dev
 npm run lint
-npm run typecheck   # tsc --noEmit (configured in Phase 1)
-npm run test        # Vitest (configured in Phase 1)
+npm run typecheck   # tsc --noEmit
 npm run build
 ```
+
+`npm run test` (Vitest) is not yet configured as of Phase 1A; it will be
+added when the testing toolchain is introduced.
 
 Before finishing any change: run lint and typecheck. Never claim a test
 passed without running it.
@@ -80,3 +82,13 @@ SUPABASE_SECRET_KEY            # server-only
 PAYMENT_PROVIDER_SECRET_KEY    # server-only
 PAYMENT_WEBHOOK_SECRET         # server-only
 ```
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+# This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

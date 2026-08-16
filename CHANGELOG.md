@@ -7,6 +7,21 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Phase 1A — Repository Baseline + Next.js Project Scaffold (2026-08-16)
+
+- Created the Phase 0 documentation baseline commit
+  (`docs: freeze Phase 0 ecommerce architecture`).
+- Scaffolded the Next.js App Router foundation at the repository root using
+  the official create-next-app workflow: TypeScript, ESLint, Tailwind CSS v4,
+  `src/` directory, `@/*` import alias, npm, Turbopack.
+- Versions resolved by the scaffold: Next.js 16.3.1, React 19.2.8,
+  TypeScript 5.x, Tailwind CSS 4.x, ESLint 9.x.
+- Added a `typecheck` script (`tsc --noEmit`); replaced the generated demo
+  homepage with a minimal foundation page; simplified root metadata.
+- Documented the `next dev` regeneration of the `nextjs-agent-rules` block
+  in `AGENTS.md` (framework behavior, committed to keep the tree clean).
+- No Supabase, shadcn/ui, or ecommerce business features introduced.
+
 ### Phase 0F — Final Architecture Correction & Freeze (2026-08-16)
 
 Documentation/architecture changes only — no implementation occurred.
